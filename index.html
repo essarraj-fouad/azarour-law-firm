@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azarour Law Firm — Recognized expertise in corporate & business law since 2010 in Tanger, Morocco.">
+    <title>Azarour Law Firm | Corporate &amp; Business Law Excellence</title>
+
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Standalone Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Three.js r128 & Modular Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Keyboard Skip Link (SOL-15) -->
+    <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+    <!-- Reading Progress Bar (SOL-01) -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigation Bar (SOL-01, SOL-02, SOL-15) -->
+    <header id="navbar" class="site-header glass-nav">
+        <div class="container navbar-inner">
+            <!-- Brand Logo: Geometric AA Monogram -->
+            <a href="#hero" class="brand-link">
+                <svg class="brand-monogram" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Azarour Law Firm Monogram">
+                    <path d="M12 52L27 12L42 52" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M18 39H36" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M24 52L39 12L54 52" stroke="#C5A86E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M30 39H48" stroke="#C5A86E" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-name">AZAROUR</span>
+                    <span class="brand-tagline">Law Firm</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop" aria-label="Primary Navigation">
+                <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+                <a href="#practice-areas" class="nav-link" data-i18n="navPractice">Practice Areas</a>
+                <a href="#trajectory" class="nav-link" data-i18n="navTurnaround">Turnaround</a>
+                <a href="#process" class="nav-link" data-i18n="navProcess">How We Work</a>
+                <a href="#clients" class="nav-link" data-i18n="navClients">Clients</a>
+            </nav>
+
+            <!-- Header Actions: Language Switcher + Consultation CTA + Mobile Button -->
+            <div class="nav-actions">
+                <div class="lang-switch" role="group" aria-label="Language Switcher">
+                    <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+                </div>
+
+                <a href="#contact" class="nav-cta" data-i18n="navConsult">Consultation</a>
+
+                <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation">
+            <a href="#about" class="mobile-nav-link" data-i18n="navAbout">About</a>
+            <a href="#practice-areas" class="mobile-nav-link" data-i18n="navPractice">Practice Areas</a>
+            <a href="#trajectory" class="mobile-nav-link" data-i18n="navTurnaround">Turnaround</a>
+            <a href="#process" class="mobile-nav-link" data-i18n="navProcess">How We Work</a>
+            <a href="#clients" class="mobile-nav-link" data-i18n="navClients">Clients</a>
+            <a href="#contact" class="mobile-nav-cta" data-i18n="navRequestConsult">Request Consultation</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. Hero Section with Refined Three.js 3D Scene & Trust Bar (SOL-04, SOL-05) -->
+        <section id="hero" class="hero-section">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-vignette" aria-hidden="true"></div>
+
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+                    <span class="hero-eyebrow-text" data-i18n="heroEyebrow">EST. 2010 &bull; TANGER, MOROCCO</span>
+                </div>
+
+                <h1 class="hero-title" data-i18n-html="heroTitleHtml">
+                    Corporate &amp; Business<br>
+                    <span class="hero-title-accent">Law Excellence</span>
+                </h1>
+
+                <p class="hero-subtitle" data-i18n="heroSubtitle">
+                    Recognized expertise in business law since 2010. Providing tailor-made strategic advice and robust legal representation to global and Moroccan enterprises.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#practice-areas" class="btn-primary" data-i18n="heroCtaPrimary">Explore Practice Areas</a>
+                    <a href="#contact" class="btn-outline" data-i18n="heroCtaSecondary">Request Consultation</a>
+                </div>
+            </div>
+
+            <!-- Integrated Trust Bar (SOL-04) -->
+            <div class="trust-bar" aria-label="Firm Key Figures">
+                <div class="container">
+                    <div class="trust-grid">
+                        <div class="trust-item">
+                            <span class="trust-value" data-count="15" data-suffix="+">15+</span>
+                            <span class="trust-label" data-i18n="trustYears">Years of Excellence (Est. 2010)</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-value" data-count="7" data-suffix="">7</span>
+                            <span class="trust-label" data-i18n="trustAreas">Core Corporate Practice Areas</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-value" data-count="28" data-suffix="+">28+</span>
+                            <span class="trust-label" data-i18n="trustClients">Moroccan &amp; Global Clients</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-value">Tanger Med</span>
+                            <span class="trust-label" data-i18n="trustHub">Strategic Business &amp; Port Hub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Our Firm + Key Industries Served (SOL-06) -->
+        <section id="about" class="about-section arch-grid-light">
+            <div class="container">
+                <div class="about-header reveal">
+                    <span class="section-kicker section-kicker--dark" data-i18n="aboutKicker">About Our Firm</span>
+                    <h2 class="section-heading" data-i18n="aboutTitle">Foundations of Legal Excellence</h2>
+                    <div class="section-divider"></div>
+                    <p class="about-intro" data-i18n="aboutIntro">
+                        Anchored in Tanger since 2010, our firm delivers business-oriented legal engineering for corporate groups, industrial leaders, and international investors.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <!-- Pillar 1 -->
+                    <article class="pillar-card tilt-card gold-glow reveal">
+                        <div class="pillar-accent-bar" aria-hidden="true"></div>
+                        <div class="tilt-card-inner">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 3l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7l8-4z"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-label" data-i18n="pillar1Label">Pillar 01</span>
+                            <h3 class="pillar-title" data-i18n="pillar1Title">The Mission</h3>
+                            <p class="pillar-desc" data-i18n="pillar1Desc">
+                                Azarour Law Firm is a highly specialized legal practice providing tailor-made strategic advice and robust legal representation to businesses.
+                            </p>
+                        </div>
+                        <div class="tilt-card-inner pillar-meta" data-i18n="pillar1Meta">Strategic Advisory &amp; Representation</div>
+                    </article>
+
+                    <!-- Pillar 2 -->
+                    <article class="pillar-card tilt-card gold-glow reveal reveal-delay-1">
+                        <div class="pillar-accent-bar" aria-hidden="true"></div>
+                        <div class="tilt-card-inner">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-label" data-i18n="pillar2Label">Pillar 02</span>
+                            <h3 class="pillar-title" data-i18n="pillar2Title">Our Team Structure</h3>
+                            <p class="pillar-desc" data-i18n="pillar2Desc">
+                                The team counts on senior and junior attorneys as well as a junior legal counsel.
+                            </p>
+                        </div>
+                        <div class="tilt-card-inner pillar-meta" data-i18n="pillar2Meta">Senior &amp; Junior Counsel Synergy</div>
+                    </article>
+
+                    <!-- Pillar 3 -->
+                    <article class="pillar-card tilt-card gold-glow reveal reveal-delay-2">
+                        <div class="pillar-accent-bar" aria-hidden="true"></div>
+                        <div class="tilt-card-inner">
+                            <div class="pillar-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <span class="pillar-label" data-i18n="pillar3Label">Pillar 03</span>
+                            <h3 class="pillar-title" data-i18n="pillar3Title">Our Heritage</h3>
+                            <p class="pillar-desc" data-i18n="pillar3Desc">
+                                Since 2010, we have successfully delivered corporate legal solutions, establishing secure and compliant business environments for our clients.
+                            </p>
+                        </div>
+                        <div class="tilt-card-inner pillar-meta" data-i18n="pillar3Meta">Established Track Record Since 2010</div>
+                    </article>
+                </div>
+
+                <!-- Key Industries Strip (SOL-06) -->
+                <div class="industries-band reveal">
+                    <div class="industries-head">
+                        <h3 class="industries-title" data-i18n="industriesTitle">Key Industries Served</h3>
+                        <p class="industries-note" data-i18n="industriesNote">Supporting high-growth industrial and international operations around Tanger Med and across Morocco.</p>
+                    </div>
+                    <div class="industries-grid">
+                        <div class="industry-pill">
+                            <span class="industry-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 17l3-9h12l3 9M5 17h14M12 8V4m-3 0h6"/></svg>
+                            </span>
+                            <span class="industry-name" data-i18n="indMaritime">Maritime &amp; Port Logistics</span>
+                        </div>
+                        <div class="industry-pill">
+                            <span class="industry-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M10.325 4.317a1.724 1.724 0 013.35 0 1.724 1.724 0 002.573 1.066 1.724 1.724 0 012.37 2.37 1.724 1.724 0 001.065 2.572 1.724 1.724 0 010 3.35 1.724 1.724 0 00-1.066 2.573 1.724 1.724 0 01-2.37 2.37 1.724 1.724 0 00-2.572 1.065 1.724 1.724 0 01-3.35 0 1.724 1.724 0 00-2.573-1.066 1.724 1.724 0 01-2.37-2.37 1.724 1.724 0 00-1.065-2.572 1.724 1.724 0 010-3.35 1.724 1.724 0 001.066-2.573 1.724 1.724 0 012.37-2.37 1.724 1.724 0 002.572-1.065z"/><circle cx="12" cy="12" r="3" stroke-width="1.6"/></svg>
+                            </span>
+                            <span class="industry-name" data-i18n="indAuto">Automotive &amp; Manufacturing</span>
+                        </div>
+                        <div class="industry-pill">
+                            <span class="industry-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </span>
+                            <span class="industry-name" data-i18n="indEnergy">Renewable Energy</span>
+                        </div>
+                        <div class="industry-pill">
+                            <span class="industry-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 21V11m0 0C12 7 9 4 5 4c0 4 3 7 7 7zm0 0c0-4 3-7 7-7 0 4-3 7-7 7z"/></svg>
+                            </span>
+                            <span class="industry-name" data-i18n="indAgro">Agro-Industry</span>
+                        </div>
+                        <div class="industry-pill">
+                            <span class="industry-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+                            </span>
+                            <span class="industry-name" data-i18n="indRetail">Real Estate, Retail &amp; Services</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Practice Areas — Filters, Icons & Balanced 7th Card (SOL-07, SOL-08) -->
+        <section id="practice-areas" class="practice-section arch-grid">
+            <div class="container">
+                <div class="practice-header reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="practiceKicker">Areas of Expertise</span>
+                        <h2 class="section-heading" data-i18n="practiceTitle">Seven Core Practice Areas</h2>
+                    </div>
+                    <p class="practice-lead" data-i18n="practiceLead">
+                        Filter by legal discipline or select any practice area below to explore our strategic goal and specialized sub-services.
+                    </p>
+                </div>
+
+                <!-- Category Filter Tabs (SOL-08) -->
+                <div id="practice-filters" class="filter-bar reveal" role="tablist" aria-label="Filter Practice Areas">
+                    <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" data-i18n="filterAll">All Practices (7)</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="corporate" data-i18n="filterCorporate">Corporate &amp; Deals (2)</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="commercial" data-i18n="filterCommercial">Commercial &amp; Tech (2)</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="risk" data-i18n="filterRisk">Risk, Labor &amp; Disputes (3)</button>
+                </div>
+
+                <div id="practice-grid" class="practice-grid">
+                    <!-- 01 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="01" data-category="corporate">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">01</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Corporate, M&amp;A &amp; Private Equity</h3>
+                            <p class="practice-card-goal">Structuring, investing, and transferring assets. Our practice supports the full lifecycle of corporate transactions.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Due Diligence</span>
+                            <span class="practice-tag">Acquisitions &amp; Equity Investments</span>
+                            <span class="practice-tag">Divestitures &amp; Business Transfers</span>
+                        </div>
+                    </article>
+
+                    <!-- 02 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="02" data-category="corporate">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 21h18M4 10h16M6 10v11m4-11v11m4-11v11m4-11v11M12 3l9 7H3l9-7z"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">02</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Governance &amp; Corporate Law</h3>
+                            <p class="practice-card-goal">Organizing, securing, and steering corporate entities. We ensure internal corporate health.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Corporate Secretarial Services</span>
+                            <span class="practice-tag">Governance Frameworks</span>
+                            <span class="practice-tag">Shareholders' Agreements</span>
+                        </div>
+                    </article>
+
+                    <!-- 03 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="03" data-category="commercial">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">03</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Contracts &amp; Commercial Operations</h3>
+                            <p class="practice-card-goal">Framing, negotiating, and optimizing business relationships. We handle the full spectrum of commercial needs.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Commercial Tools</span>
+                            <span class="practice-tag">Commercial Contracts</span>
+                            <span class="practice-tag">Supply &amp; Partnership</span>
+                        </div>
+                    </article>
+
+                    <!-- 04 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="04" data-category="commercial">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">04</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Technologies, Data &amp; Innovation</h3>
+                            <p class="practice-card-goal">Protecting assets and leveraging innovation. We guide companies through the digital landscape.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Data Privacy</span>
+                            <span class="practice-tag">IT/Software Agreements</span>
+                            <span class="practice-tag">Intellectual Property</span>
+                        </div>
+                    </article>
+
+                    <!-- 05 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="05" data-category="risk">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">05</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Restructuring &amp; Special Situations</h3>
+                            <p class="practice-card-goal">Anticipating challenges and executing turnarounds. We assist distressed companies.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Insolvency Proceedings</span>
+                            <span class="practice-tag">Restructuring Strategies</span>
+                            <span class="practice-tag">Creditor Negotiations</span>
+                        </div>
+                    </article>
+
+                    <!-- 06 -->
+                    <article class="practice-card tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="06" data-category="risk">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">06</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Employment &amp; Labor Law</h3>
+                            <p class="practice-card-goal">Anticipating and managing human capital risks. We protect your business.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-tags">
+                            <span class="practice-tag">Contractual Frameworks</span>
+                            <span class="practice-tag">Dispute Resolution</span>
+                            <span class="practice-tag">Policy &amp; Compliance</span>
+                        </div>
+                    </article>
+
+                    <!-- 07: Balanced 2-Column Feature Banner when unfiltered (SOL-07) -->
+                    <article class="practice-card practice-card--banner tilt-card gold-glow reveal" role="button" tabindex="0" data-area-id="07" data-category="risk">
+                        <div class="tilt-card-inner">
+                            <div class="practice-card-top">
+                                <div class="practice-card-id">
+                                    <span class="practice-card-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 6h18M12 3v18m-7-7l2-8 2 8a2 2 0 01-4 0zm10 0l2-8 2 8a2 2 0 01-4 0zM8 21h8"/></svg>
+                                    </span>
+                                    <span class="practice-card-num">07</span>
+                                </div>
+                                <span class="practice-card-arrow" aria-hidden="true">&rarr;</span>
+                            </div>
+                            <h3 class="practice-card-title">Litigation &amp; Dispute Resolution</h3>
+                            <p class="practice-card-goal">Defending interests and securing outcomes.</p>
+                        </div>
+                        <div class="tilt-card-inner practice-card-banner-right">
+                            <div class="practice-card-tags">
+                                <span class="practice-tag">Commercial Litigation</span>
+                                <span class="practice-tag">Mediation</span>
+                                <span class="practice-tag">Crisis Management</span>
+                            </div>
+                            <span class="practice-card-banner-cta" data-i18n="bannerCta">View Practice Details &rarr;</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Interactive Turnaround Trajectory + Dynamic Detail Panel (SOL-10) -->
+        <section id="trajectory" class="trajectory-section">
+            <div class="container">
+                <div class="trajectory-header reveal">
+                    <span class="section-kicker" data-i18n="trajKicker">Restructuring &amp; Special Situations</span>
+                    <h2 class="section-heading" data-i18n="trajTitle">The Turnaround Trajectory</h2>
+                    <p class="trajectory-subtitle" data-i18n="trajSubtitle">
+                        Anticipating challenges and executing turnarounds. Select each phase below to inspect our structured legal intervention and deliverables.
+                    </p>
+                </div>
+
+                <div class="trajectory-grid" role="tablist" aria-label="Turnaround Trajectory Stages">
+                    <div class="trajectory-line" aria-hidden="true"></div>
+
+                    <button type="button" id="traj-btn-1" class="traj-step is-active reveal" role="tab" aria-selected="true" aria-controls="trajectory-detail" data-step="1">
+                        <div class="traj-badge">1</div>
+                        <h3 class="traj-title" data-i18n="trajStep1Title">Insolvency Proceedings</h3>
+                        <p class="traj-desc" data-i18n="trajStep1Desc">Expert navigation of formal legal insolvency frameworks to protect continuity and corporate value.</p>
+                    </button>
+
+                    <button type="button" id="traj-btn-2" class="traj-step reveal reveal-delay-1" role="tab" aria-selected="false" aria-controls="trajectory-detail" data-step="2">
+                        <div class="traj-badge">2</div>
+                        <h3 class="traj-title" data-i18n="trajStep2Title">Restructuring Strategies</h3>
+                        <p class="traj-desc" data-i18n="trajStep2Desc">Architecting complex liability management and operational reorganization blueprints.</p>
+                    </button>
+
+                    <button type="button" id="traj-btn-3" class="traj-step reveal reveal-delay-2" role="tab" aria-selected="false" aria-controls="trajectory-detail" data-step="3">
+                        <div class="traj-badge">3</div>
+                        <h3 class="traj-title" data-i18n="trajStep3Title">Creditor Negotiations</h3>
+                        <p class="traj-desc" data-i18n="trajStep3Desc">High-stakes resolution and debt management to secure sustainable long-term agreements.</p>
+                    </button>
+                </div>
+
+                <!-- Dynamic Detail Panel (SOL-10) -->
+                <div id="trajectory-detail" class="trajectory-detail reveal" role="tabpanel" aria-live="polite">
+                    <div>
+                        <span id="traj-detail-kicker" class="traj-detail-kicker">Phase 01 • Protective Legal Shield</span>
+                        <h3 id="traj-detail-title" class="traj-detail-title">Insolvency Proceedings</h3>
+                        <p id="traj-detail-summary" class="traj-detail-summary"></p>
+                        <a href="#contact" id="traj-cta" class="btn-primary" data-i18n="trajCta">Request Restructuring Assessment &rarr;</a>
+                    </div>
+                    <div class="traj-detail-actions-box">
+                        <h4 class="traj-detail-actions-title" data-i18n="trajActionsHeading">Key Legal Interventions &amp; Deliverables</h4>
+                        <ul id="traj-detail-list" class="traj-detail-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. How We Work — Methodology (SOL-06) -->
+        <section id="process" class="process-section arch-grid-light">
+            <div class="container">
+                <div class="process-header reveal">
+                    <span class="section-kicker section-kicker--dark" data-i18n="processKicker">Our Methodology</span>
+                    <h2 class="section-heading" data-i18n="processTitle">How We Partner With You</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-card reveal">
+                        <span class="process-step-num">01</span>
+                        <h3 class="process-title" data-i18n="process1Title">Confidential Intake</h3>
+                        <p class="process-desc" data-i18n="process1Desc">Rapid assessment of your legal, operational, and commercial context under strict attorney-client privilege.</p>
+                    </article>
+
+                    <article class="process-card reveal reveal-delay-1">
+                        <span class="process-step-num">02</span>
+                        <h3 class="process-title" data-i18n="process2Title">Tailored Legal Roadmap</h3>
+                        <p class="process-desc" data-i18n="process2Desc">Design of a pragmatic, risk-calibrated legal strategy aligned with your governance, deadlines, and business objectives.</p>
+                    </article>
+
+                    <article class="process-card reveal reveal-delay-2">
+                        <span class="process-step-num">03</span>
+                        <h3 class="process-title" data-i18n="process3Title">Execution &amp; Protection</h3>
+                        <p class="process-desc" data-i18n="process3Desc">Rigorous drafting, negotiation, and courtroom or transactional representation to secure durable outcomes.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Representative Clients — Dual-Mode Showcase & Sector Directory (SOL-11) -->
+        <section id="clients" class="clients-section">
+            <div class="container">
+                <div class="clients-header reveal">
+                    <span class="section-kicker section-kicker--dark" data-i18n="clientsKicker">Trusted Partnerships</span>
+                    <h2 class="section-heading" data-i18n="clientsTitle">Representative Clients</h2>
+                    <p class="clients-subtitle" data-i18n="clientsSubtitle">
+                        Leading industrial, maritime, automotive, energy, and commercial organizations across Morocco and internationally.
+                    </p>
+                </div>
+
+                <!-- View / Sector Switcher (SOL-11) -->
+                <div id="clients-toolbar" class="clients-toolbar reveal" role="tablist" aria-label="Representative Clients View">
+                    <button type="button" class="filter-btn filter-btn--light is-active" role="tab" aria-selected="true" data-client-view="marquee" data-i18n="clientsViewMarquee">Showcase (28)</button>
+                    <button type="button" class="filter-btn filter-btn--light" role="tab" aria-selected="false" data-client-view="all" data-i18n="clientsViewAll">All Directory (28)</button>
+                    <button type="button" class="filter-btn filter-btn--light" role="tab" aria-selected="false" data-client-view="maritime" data-i18n="clientsViewMaritime">Ports &amp; Maritime (5)</button>
+                    <button type="button" class="filter-btn filter-btn--light" role="tab" aria-selected="false" data-client-view="automotive" data-i18n="clientsViewAuto">Automotive &amp; Industry (14)</button>
+                    <button type="button" class="filter-btn filter-btn--light" role="tab" aria-selected="false" data-client-view="services" data-i18n="clientsViewServices">Energy, Agro &amp; Services (9)</button>
+                </div>
+            </div>
+
+            <!-- Marquee Showcase View -->
+            <div id="clients-marquee-view">
+                <div class="marquee-wrapper">
+                    <div class="marquee-fade marquee-fade--left" aria-hidden="true"></div>
+                    <div class="marquee-fade marquee-fade--right" aria-hidden="true"></div>
+                    <div id="marquee-track" class="animate-marquee">
+                        <div class="client-badge"><span class="client-name">Tanger City Mall</span></div>
+                        <div class="client-badge"><span class="client-name">TMSA</span></div>
+                        <div class="client-badge"><span class="client-name">Tanger Med Zones</span></div>
+                        <div class="client-badge"><span class="client-name">GVD Plastic Systems</span></div>
+                        <div class="client-badge"><span class="client-name">Driscoll's</span></div>
+                        <div class="client-badge"><span class="client-name">Tanger Med Port Authority</span></div>
+                        <div class="client-badge"><span class="client-name">Tanger Automotive City</span></div>
+                        <div class="client-badge"><span class="client-name">TI Automotive</span></div>
+                        <div class="client-badge"><span class="client-name">Siemens Gamesa Renewable Energy</span></div>
+                        <div class="client-badge"><span class="client-name">Landor</span></div>
+                        <div class="client-badge"><span class="client-name">APM Terminals</span></div>
+                        <div class="client-badge"><span class="client-name">Takata</span></div>
+                        <div class="client-badge"><span class="client-name">Varroc</span></div>
+                        <div class="client-badge"><span class="client-name">SFC Solutions</span></div>
+                        <div class="client-badge"><span class="client-name">Feinmetall</span></div>
+                        <div class="client-badge"><span class="client-name">Continental</span></div>
+                        <div class="client-badge"><span class="client-name">Nissan</span></div>
+                        <div class="client-badge"><span class="client-name">JTEKT Corporation</span></div>
+                        <div class="client-badge"><span class="client-name">Standard Profil</span></div>
+                        <div class="client-badge"><span class="client-name">Hortifrut</span></div>
+                        <div class="client-badge"><span class="client-name">Delphi Technologies</span></div>
+                        <div class="client-badge"><span class="client-name">Svitzer</span></div>
+                        <div class="client-badge"><span class="client-name">Euro Assurance</span></div>
+                        <div class="client-badge"><span class="client-name">Noreba</span></div>
+                        <div class="client-badge"><span class="client-name">Aptiv</span></div>
+                        <div class="client-badge"><span class="client-name">Marelli</span></div>
+                        <div class="client-badge"><span class="client-name">Grupo Acasa</span></div>
+                        <div class="client-badge"><span class="client-name">Ibercacao</span></div>
+                    </div>
+                </div>
+                <div class="marquee-controls">
+                    <button id="marquee-toggle" type="button" class="marquee-toggle-btn" aria-pressed="false" data-i18n="marqueePause">Pause Scrolling</button>
+                </div>
+            </div>
+
+            <!-- Filterable Sector Directory View -->
+            <div class="container">
+                <div id="clients-directory-view" class="clients-directory hidden" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- 7. Contact & High-Conversion Consultation Section (SOL-12, SOL-13) -->
+        <section id="contact" class="contact-section arch-grid">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="reveal">
+                        <span class="section-kicker" data-i18n="contactKicker">Get in Touch</span>
+                        <h2 class="section-heading" data-i18n="contactTitle">Partnering for Your Success</h2>
+                        <p class="contact-lead" data-i18n="contactLead">
+                            Azarour Law Firm — Your strategic partner for secure and prosperous business operations.
+                        </p>
+
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label" data-i18n="contactAddrLabel">Office Address</span>
+                                    <p class="contact-value">18 r&eacute;sidence bouchra - place des nations<br>Tanger, Morocco</p>
+                                    <a href="https://www.google.com/maps/search/?api=1&amp;query=18+Residence+Bouchra+Place+des+Nations+Tanger+Morocco" target="_blank" rel="noopener noreferrer" class="contact-action-link" data-i18n="contactMapsLink">Open in Google Maps &nearr;</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label" data-i18n="contactEmailLabel">Email</span>
+                                    <div class="contact-inline">
+                                        <a href="mailto:info@azarourlawfirm.com" class="contact-value">info@azarourlawfirm.com</a>
+                                        <button type="button" class="copy-btn" data-copy="info@azarourlawfirm.com" data-i18n="copyBtn">Copy</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label" data-i18n="contactPhoneLabel">Phone</span>
+                                    <div class="contact-inline">
+                                        <a href="tel:+212539942702" class="contact-value">+212 539 942 702</a>
+                                        <button type="button" class="copy-btn" data-copy="+212 539 942 702" data-i18n="copyBtn">Copy</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label" data-i18n="contactWebLabel">Website</span>
+                                    <span class="contact-value">www.azarourlawfirm.com</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Legal Privilege Reassurance (SOL-13) -->
+                        <div class="privilege-box">
+                            <span class="privilege-icon" aria-hidden="true">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <span class="privilege-title" data-i18n="privilegeTitle">Strict Confidentiality</span>
+                                <p class="privilege-text" data-i18n="privilegeText">All inquiries and shared documents are handled with full discretion under Legal Professional Privilege.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enriched Consultation Form (SOL-12) -->
+                    <div class="reveal reveal-delay-form">
+                        <div class="form-card">
+                            <h3 class="form-title" data-i18n="formTitle">Request a Consultation</h3>
+                            <p class="form-subtitle" data-i18n="formSubtitle">Qualify your request below and our legal team will respond promptly and confidentially.</p>
+
+                            <form id="consultation-form" class="consultation-form">
+                                <div class="form-row">
+                                    <div>
+                                        <label class="form-label" for="name" data-i18n="labelName">Full Name</label>
+                                        <input type="text" id="name" name="name" required placeholder="John Doe" data-i18n-placeholder="phName" class="form-control">
+                                    </div>
+                                    <div>
+                                        <label class="form-label" for="company" data-i18n="labelCompany">Company / Organization</label>
+                                        <input type="text" id="company" name="company" placeholder="Enterprise Name" data-i18n-placeholder="phCompany" class="form-control">
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div>
+                                        <label class="form-label" for="email" data-i18n="labelEmail">Email Address</label>
+                                        <input type="email" id="email" name="email" required placeholder="name@company.com" data-i18n-placeholder="phEmail" class="form-control">
+                                    </div>
+                                    <div>
+                                        <label class="form-label" for="area" data-i18n="labelArea">Practice Area</label>
+                                        <select id="area" name="area" class="form-control">
+                                            <option value="Corporate, M&A & Private Equity">Corporate, M&amp;A &amp; Private Equity</option>
+                                            <option value="Governance & Corporate Law">Governance &amp; Corporate Law</option>
+                                            <option value="Contracts & Commercial Operations">Contracts &amp; Commercial Operations</option>
+                                            <option value="Technologies, Data & Innovation">Technologies, Data &amp; Innovation</option>
+                                            <option value="Restructuring & Special Situations">Restructuring &amp; Special Situations</option>
+                                            <option value="Employment & Labor Law">Employment &amp; Labor Law</option>
+                                            <option value="Litigation & Dispute Resolution">Litigation &amp; Dispute Resolution</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Urgency Level Selector (SOL-12) -->
+                                <fieldset class="urgency-group">
+                                    <legend class="form-label" data-i18n="labelUrgency">Matter Priority / Timeline</legend>
+                                    <div class="urgency-options">
+                                        <label class="urgency-option">
+                                            <input type="radio" id="urg-standard" name="urgency" value="standard" checked>
+                                            <span class="urgency-pill" data-i18n="urgStandard">Standard Inquiry</span>
+                                        </label>
+                                        <label class="urgency-option">
+                                            <input type="radio" id="urg-sensitive" name="urgency" value="sensitive">
+                                            <span class="urgency-pill" data-i18n="urgSensitive">Time-Sensitive Deal</span>
+                                        </label>
+                                        <label class="urgency-option">
+                                            <input type="radio" id="urg-urgent" name="urgency" value="urgent">
+                                            <span class="urgency-pill" data-i18n="urgUrgent">Urgent Dispute / Restructuring</span>
+                                        </label>
+                                    </div>
+                                </fieldset>
+
+                                <div>
+                                    <label class="form-label" for="message" data-i18n="labelMessage">Inquiry Details</label>
+                                    <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your legal requirements..." data-i18n-placeholder="phMessage" class="form-control"></textarea>
+                                </div>
+
+                                <button type="submit" class="form-submit" data-i18n="submitBtn">Submit Consultation Request</button>
+                            </form>
+
+                            <!-- Confirmation Summary & Mailto Launch (SOL-12) -->
+                            <div id="form-success" class="form-success hidden" role="status" aria-live="polite">
+                                <div class="form-success-head">
+                                    <div class="form-success-icon" aria-hidden="true">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="form-success-title" data-i18n="successTitle">Consultation Request Prepared</h4>
+                                    <p class="form-success-text" data-i18n="successText">Review your inquiry summary below. You can dispatch it directly via your email client or submit another request.</p>
+                                </div>
+                                <div id="form-summary" class="form-summary"></div>
+                                <div class="form-success-actions">
+                                    <a id="mailto-launch" href="mailto:info@azarourlawfirm.com" class="btn-primary" data-i18n="btnMailto">Send via Email Client &rarr;</a>
+                                    <button id="form-reset-btn" type="button" class="btn-outline" data-i18n="btnAnother">Submit Another Inquiry</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Institutional 4-Column Footer (SOL-03) -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <svg class="footer-monogram" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M12 52L27 12L42 52" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 39H36" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M24 52L39 12L54 52" stroke="#C5A86E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M30 39H48" stroke="#C5A86E" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                        <span class="footer-brand-name">AZAROUR LAW FIRM</span>
+                    </div>
+                    <p class="footer-desc" data-i18n="footerDesc">Specialized corporate &amp; business law practice delivering tailor-made strategic advice and representation since 2010.</p>
+                    <span class="footer-badge" data-i18n="heroEyebrow">EST. 2010 &bull; TANGER, MOROCCO</span>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title" data-i18n="footerNavTitle">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about" class="footer-link" data-i18n="navAbout">About</a></li>
+                        <li><a href="#practice-areas" class="footer-link" data-i18n="navPractice">Practice Areas</a></li>
+                        <li><a href="#trajectory" class="footer-link" data-i18n="navTurnaround">Turnaround</a></li>
+                        <li><a href="#process" class="footer-link" data-i18n="navProcess">How We Work</a></li>
+                        <li><a href="#clients" class="footer-link" data-i18n="navClients">Clients</a></li>
+                        <li><a href="#contact" class="footer-link" data-i18n="navConsult">Consultation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title" data-i18n="footerPracticesTitle">Core Practices</h4>
+                    <ul class="footer-links">
+                        <li><button type="button" class="footer-link" data-open-area="01">Corporate, M&amp;A &amp; Private Equity</button></li>
+                        <li><button type="button" class="footer-link" data-open-area="02">Governance &amp; Corporate Law</button></li>
+                        <li><button type="button" class="footer-link" data-open-area="03">Contracts &amp; Commercial Operations</button></li>
+                        <li><button type="button" class="footer-link" data-open-area="05">Restructuring &amp; Special Situations</button></li>
+                        <li><button type="button" class="footer-link" data-open-area="07">Litigation &amp; Dispute Resolution</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title" data-i18n="footerOfficeTitle">Tanger Office</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link">18 r&eacute;sidence bouchra, Place des Nations, Tanger</li>
+                        <li><a href="mailto:info@azarourlawfirm.com" class="footer-link">info@azarourlawfirm.com</a></li>
+                        <li><a href="tel:+212539942702" class="footer-link">+212 539 942 702</a></li>
+                        <li class="footer-link">www.azarourlawfirm.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy" data-i18n="footerCopy">&copy; 2026 Azarour Law Firm. All rights reserved.</p>
+                <p class="footer-legal" data-i18n="footerLegal">Tanger, Morocco &bull; Strict Confidentiality &amp; Legal Privilege</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Practice Area Detail Modal — Prev/Next & Focus Trap (SOL-09) -->
+    <div id="practice-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button id="close-modal" type="button" class="modal-close" aria-label="Close modal">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="modal-meta-row">
+                <span id="modal-num" class="modal-num"></span>
+                <span id="modal-counter" class="modal-counter"></span>
+            </div>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <p id="modal-goal" class="modal-goal"></p>
+            <div id="modal-items" class="modal-items"></div>
+            <div class="modal-footer">
+                <div class="modal-nav-group">
+                    <button id="modal-prev" type="button" class="modal-nav-btn" data-i18n="modalPrev">&larr; Previous</button>
+                    <button id="modal-next" type="button" class="modal-nav-btn" data-i18n="modalNext">Next &rarr;</button>
+                </div>
+                <a href="#contact" id="modal-cta" class="modal-cta" data-i18n="modalCta">Discuss This Area</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back-to-Top Button (SOL-01) -->
+    <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <!-- Toast Notification (SOL-13, SOL-15) -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
